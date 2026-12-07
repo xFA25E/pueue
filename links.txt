@@ -1,0 +1,10 @@
+https://github.com/Nukesor/pueue/issues/49
+https://github.com/xFA25E/pueue
+https://github.com/undercover-el/undercover.el
+https://github.com/jorgenschaefer/emacs-buttercup/blob/master/docs/writing-tests.md
+https://github.com/DarwinAwardWinner/with-simulated-input
+https://github.com/ecukes/ecukes
+https://github.com/wyrickre/dot-mode
+https://github.com/dickmao/nntwitter/tree/174eb3bdb1339872b62fe2bf0c27d9a3eb142d27
+https://github.com/dickmao/nndiscourse
+https://github.com/jtbm37/omnisharp.el/tree/ce606ec2b1b8427cc153ceb87e70e5ea1fd48852
